@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Carlota Reyes, desarrolladora de software en formación en Granada.">
+  <meta name="theme-color" content="#07181b">
+  <title>Carlota Reyes de Federico | Desarrolladora de software</title>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%2307181b%22/><text x=%2232%22 y=%2241%22 text-anchor=%22middle%22 font-family=%22Georgia%22 font-size=%2227%22 fill=%22%238ce8bd%22>CR</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="mobile-header">
+    <a class="monogram" href="#inicio" aria-label="Ir al inicio">CR</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="sr-only">Abrir menú</span>
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Navegación móvil">
+      <a href="#inicio">Inicio</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#formacion">Formación</a>
+      <a href="#tecnologias">Tecnologías</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <aside class="sidebar" aria-label="Navegación principal">
+    <a class="monogram" href="#inicio" aria-label="Ir al inicio">CR</a>
+    <nav class="side-nav">
+      <a class="active" href="#inicio">Inicio</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#formacion">Formación</a>
+      <a href="#tecnologias">Tecnologías</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="sidebar-social" aria-label="Enlaces sociales">
+      <a href="https://github.com/carlotareyesdefed" target="_blank" rel="noreferrer"
+        aria-label="GitHub de Carlota Reyes">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M12 .7A11.5 11.5 0 0 0 8.4 23c.6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.5.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.8 5.4-5.5 5.7.4.4.8 1.1.8 2.1v3.2c0 .4.2.7.8.6A11.5 11.5 0 0 0 12 .7Z" />
+        </svg>
+      </a>
+      <a href="https://www.linkedin.com/in/TU_USUARIO" target="_blank" rel="noreferrer"
+        data-placeholder="Añade aquí tu URL real de LinkedIn" aria-label="LinkedIn de Carlota Reyes, enlace pendiente">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M5.2 7.8H1.5V22h3.7V7.8ZM3.4 1A2.2 2.2 0 1 0 3.4 5.4 2.2 2.2 0 0 0 3.4 1ZM22.5 13.9c0-4.3-2.3-6.3-5.3-6.3-2.5 0-3.6 1.4-4.2 2.3V7.8H9.3V22H13v-7c0-1.8.4-3.6 2.7-3.6s2.3 2.1 2.3 3.7V22h3.7l.8-8.1Z" />
+        </svg>
+      </a>
+      <a href="mailto:carlota.reyesdefed@gmail.com" aria-label="Correo de Carlota Reyes">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M2 4.5h20a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2Zm10 8.2 8.6-6.2H3.4l8.6 6.2Zm0 2.4L2 7.9v9.6h20V7.9l-10 7.2Z" />
+        </svg>
+      </a>
+    </div>
+  </aside>
+
+  <main id="contenido">
+    <section id="inicio" class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="location">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 22s7-6.2 7-13A7 7 0 1 0 5 9c0 6.8 7 13 7 13Zm0-9.5A3.5 3.5 0 1 1 12 5a3.5 3.5 0 0 1 0 7.5Z" />
+          </svg>
+          Granada, España
+        </p>
+        <h1 id="hero-title">Carlota<br>Reyes de<br>Federico</h1>
+        <p class="role">Desarrolladora de software en formación</p>
+        <p class="hero-intro">Creo proyectos web y sigo aprendiendo cada día.</p>
+        <div class="hero-actions" aria-label="Acciones principales">
+          <a class="button button-primary" href="#proyectos">Ver proyectos</a>
+          <a class="button button-ghost" href="https://github.com/carlotareyesdefed" target="_blank"
+            rel="noreferrer">GitHub</a>
+          <a class="button button-ghost" href="https://www.linkedin.com/in/TU_USUARIO" target="_blank" rel="noreferrer"
+            data-placeholder="Añade aquí tu URL real de LinkedIn">LinkedIn</a>
+          <a class="button button-ghost" href="assets/CV-Carlota-Reyes.pdf" download
+            data-placeholder="Añade el archivo assets/CV-Carlota-Reyes.pdf">Descargar CV</a>
+          <a class="button button-ghost" href="#contacto">Contactar</a>
+        </div>
+      </div>
+
+      <figure class="portrait reveal">
+        <span class="portrait-line" aria-hidden="true"></span>
+        <img src="assets/profile.jpg" alt="Retrato profesional de Carlota Reyes de Federico" width="1122" height="1308"
+          fetchpriority="high">
+        <figcaption>Disponible para oportunidades de prácticas y colaboración</figcaption>
+      </figure>
+    </section>
+
+    <div class="content-shell">
+      <section id="sobre-mi" class="section split-section reveal" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">Perfil</p>
+          <h2 id="about-title">Sobre mí</h2>
+        </div>
+        <div class="section-copy">
+          <p>Soy una entusiasta del desarrollo de software, apasionada por la tecnología y por aprender nuevas
+            herramientas y lenguajes de programación. Me gusta mejorar mis habilidades y desarrollar mis propios
+            proyectos.</p>
+          <p>Soy una persona activa, responsable y con iniciativa. He compaginado mis estudios con trabajos en otros
+            sectores, especialmente en hostelería, para financiar mi formación. Estas experiencias me han ayudado a
+            desarrollar habilidades de organización, adaptación y trabajo en equipo.</p>
+        </div>
+      </section>
+
+      <section id="formacion" class="section split-section reveal" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="eyebrow">Recorrido</p>
+          <h2 id="education-title">Formación</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="timeline-date">2025 — 2026</div>
+            <h3>Primer curso de Desarrollo de Aplicaciones Web</h3>
+            <p>STEM Granada</p>
+          </li>
+          <li class="current">
+            <div class="timeline-date">2026 — 2027</div>
+            <h3>Segundo curso de Desarrollo de Aplicaciones Web</h3>
+            <p>Escuela Arte Granada · Actualmente en curso</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="tecnologias" class="section split-section reveal" aria-labelledby="tech-title">
+        <div class="section-heading">
+          <p class="eyebrow">Herramientas</p>
+          <h2 id="tech-title">Tecnologías</h2>
+        </div>
+        <ul class="tech-list" aria-label="Tecnologías con las que trabaja Carlota">
+          <li>Java</li>
+          <li>Spring Boot</li>
+          <li>JavaScript</li>
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>Tailwind CSS</li>
+          <li>Bootstrap</li>
+          <li>WordPress</li>
+          <li>PHP</li>
+          <li>MySQL</li>
+          <li>Git / GitHub</li>
+        </ul>
+      </section>
+
+      <section id="proyectos" class="section projects-section reveal" aria-labelledby="projects-title">
+        <div class="projects-heading">
+          <div>
+            <p class="eyebrow">Selección</p>
+            <h2 id="projects-title">Proyectos</h2>
+          </div>
+          <p>Proyectos académicos y personales con los que he puesto en práctica distintas tecnologías web.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image"><img src="assets/nutri-web.png" alt="Captura del proyecto NutriWeb" width="1448"
+                height="1086" loading="lazy"></div>
+            <div class="project-body">
+              <p class="project-number">Proyecto 01</p>
+              <h3>NutriWeb</h3>
+              <p>Aplicación web full stack para el seguimiento digestivo diario.</p>
+              <ul class="project-tech">
+                <li>Spring Boot</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/carlotareyesdefed/nutri-web" target="_blank"
+                  rel="noopener noreferrer">Repositorio</a>
+                <a href="https://youtu.be/3MLG9jMnFY8" target="_blank" rel="noopener noreferrer">
+                  Vídeo demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image"><img src="assets/stem-farm.png" alt="Captura del juego STEMFarm" width="1448"
+                height="1086" loading="lazy"></div>
+            <div class="project-body">
+              <p class="project-number">Proyecto 02</p>
+              <h3>STEMFarm</h3>
+              <p>Juego de gestión de una granja desarrollado con JavaScript.</p>
+              <ul class="project-tech">
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/carlotareyesdefed/juego-granja" target="_blank"
+                  rel="noopener noreferrer">Repositorio</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image"><img src="assets/rick-morty.png" alt="Captura del proyecto R&M Wiki" width="1400"
+                height="700" loading="lazy"></div>
+            <div class="project-body">
+              <p class="project-number">Proyecto 03</p>
+              <h3>R&amp;M Wiki</h3>
+              <p>Wiki con búsqueda de personajes de Rick y Morty mediante una API REST.</p>
+              <ul class="project-tech">
+                <li>JavaScript</li>
+                <li>API REST</li>
+                <li>CSS3</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/carlotareyesdefed/rick-and-morty-wiki" target="_blank"
+                  rel="noopener noreferrer">Repositorio</a>
+                <a href="https://carlotareyesdefed.github.io/rick-and-morty-wiki/" target="_blank"
+                  rel="noopener noreferrer">Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image"><img src="assets/nimbo.png" alt="Captura de la landing page Nimbo" width="2048"
+                height="1111" loading="lazy"></div>
+            <div class="project-body">
+              <p class="project-number">Proyecto 04</p>
+              <h3>Nimbo</h3>
+              <p>Landing page de una plataforma ficticia de gestión de equipos con modo claro y oscuro.</p>
+              <ul class="project-tech">
+                <li>Tailwind CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/carlotareyesdefed/nimbo" target="_blank"
+                  rel="noopener noreferrer">Repositorio</a>
+                <a href="https://carlotareyesdefed.github.io/nimbo/" target="_blank" rel="noopener noreferrer">Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image"><img src="assets/nomada.png" alt="Captura de la landing page Nómada Coworking"
+                width="2048" height="1111" loading="lazy"></div>
+            <div class="project-body">
+              <p class="project-number">Proyecto 05</p>
+              <h3>Nómada Coworking</h3>
+              <p>Landing page responsive para un espacio de coworking.</p>
+              <ul class="project-tech">
+                <li>Bootstrap</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/carlotareyesdefed/nomada-coworking" target="_blank"
+                  rel="noopener noreferrer">Repositorio</a>
+                <a href="https://carlotareyesdefed.github.io/nomada-coworking/" target="_blank"
+                  rel="noopener noreferrer">Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image"><img src="assets/bazar-xin.png" alt="Captura de la aplicación Bazar Xin"
+                width="1447" height="1087" loading="lazy"></div>
+            <div class="project-body">
+              <p class="project-number">Proyecto 06</p>
+              <h3>Bazar Xin</h3>
+              <p>Aplicación con autenticación, catálogo, compras y preferencias.</p>
+              <ul class="project-tech">
+                <li>PHP</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/carlotareyesdefed/bazar-php" target="_blank"
+                  rel="noopener noreferrer">Repositorio</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contacto" class="section contact-section reveal" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Hablemos</p>
+          <h2 id="contact-title">¿Tienes un proyecto<br>en mente?</h2>
+        </div>
+        <div class="contact-copy">
+          <p>Estoy abierta a oportunidades de prácticas, proyectos y colaboraciones en las que pueda seguir aprendiendo
+            y aportar mis habilidades.</p>
+          <div class="contact-links">
+            <a href="mailto:carlota.reyesdefed@gmail.com">
+              <span>Correo</span><strong>carlota.reyesdefed@gmail.com</strong>
+            </a>
+            <a href="https://github.com/carlotareyesdefed" target="_blank" rel="noreferrer">
+              <span>GitHub</span><strong>@carlotareyesdefed</strong>
+            </a>
+            <a href="https://www.linkedin.com/in/TU_USUARIO" target="_blank" rel="noreferrer"
+              data-placeholder="Añade aquí tu URL real de LinkedIn">
+              <span>LinkedIn</span><strong>Perfil pendiente de enlazar</strong>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>© <span id="current-year">2026</span> Carlota Reyes de Federico</p>
+    <a href="#inicio">Volver al inicio</a>
+  </footer>
+
+  <div class="placeholder-toast" role="status" aria-live="polite" aria-hidden="true"></div>
+</body>
+
+</html>
